@@ -1,0 +1,127 @@
+Fragile / Tough
+Quiet / Loud
+Tiny / Huge
+Cheap / Priceless
+Cold / Warm
+Useful / Decorative
+Ancient / Modern
+Smooth / Rough
+Plain / Colourful
+Serious / Playful
+Indoors / Outdoors
+Light / Heavy
+Natural / Man-made
+Calming / Exciting
+Soft / Hard
+Common / Rare
+Round / Angular
+Safe / Dangerous
+Dry / Wet
+Clean / Dirty
+Slow / Fast
+Simple / Complex
+Boring / Fascinating
+Ugly / Beautiful
+Day / Night
+Summer / Winter
+Land / Sea
+Ground / Sky
+City / Countryside
+Home / Work
+Alone / In a crowd
+For kids / For adults
+Humble / Fancy
+Cute / Scary
+Happy / Sad
+Funny / Solemn
+Odourless / Smelly
+Tasteless / Delicious
+Dull / Shiny
+Dark / Bright
+Transparent / Opaque
+Bendy / Rigid
+Hollow / Full
+Flat / Tall
+Thin / Thick
+Short / Long
+Blunt / Sharp
+Still / Moving
+Silent film / Action film
+Lasts a day / Lasts forever
+Used daily / Used once
+Forgettable / Iconic
+Easy to hide / Hard to hide
+Easy to make / Hard to make
+Easy to carry / Hard to carry
+Easy to lose / Hard to lose
+Easy to clean / Hard to clean
+Easy to draw / Hard to draw
+Easy to break / Hard to break
+One piece / Many parts
+One colour / Many colours
+Needs no skill / Needs training
+Low-tech / High-tech
+Relaxing / Stressful
+Healthy / Unhealthy
+Practical / Pointless
+Polite gift / Rude gift
+Bad present / Great present
+Bad pillow / Good pillow
+Bad hat / Good hat
+Bad weapon / Good weapon
+Bad pet / Good pet
+Bad snack / Good snack
+Bad doorstop / Good doorstop
+Sinks / Floats
+Does not roll / Rolls well
+Fireproof / Burns easily
+Cosy / Unwelcoming
+Breakfast / Midnight
+Monday / Saturday
+Childhood / Old age
+Past / Future
+Peace / War
+Science / Magic
+Art / Engineering
+Sport / Study
+Farm / Factory
+Desert / Jungle
+Beach / Mountain
+Forest / Office
+Castle / Cottage
+Kitchen / Garage
+Bedroom / Garden
+School / Hospital
+Library / Nightclub
+Wedding / Funeral
+Birthday / Exam
+Holiday / Emergency
+Picnic / Banquet
+Detective / Clown
+King / Beggar
+Baby / Grandparent
+Sailor / Astronaut
+Chef / Mechanic
+Artist / Soldier
+Introvert / Extrovert
+Cat / Dog
+Mouse / Elephant
+Whisper / Shout
+Whole hand / One finger
+Touch it / Only look
+Seen / Heard
+Head / Feet
+Share it / Keep it
+Show off / Hide away
+Keep / Throw away
+Trust it / Doubt it
+Respectable / Suspicious
+Ordinary / Mysterious
+Innocent / Guilty
+Earth / Outer space
+Rain / Sunshine
+Classic / Trendy
+Local / Exotic
+Solid investment / Waste of money
+Nobody owns one / Everybody owns one
+Nobody would miss it / Everyone would panic
